@@ -1,0 +1,112 @@
+
+*{
+padding:0;
+margin:0;
+box-sizing: border-box;
+color:white;
+}
+ 
+html, body{
+height:100%;
+width:100%;
+background-color: black;
+}
+
+.container{
+  height: 100vh;
+  padding: 1rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:2.5rem;
+}
+
+form{
+  width:45rem;
+  display: flex;
+  justify-content: space-between;
+  border:1px solid white;
+  gap:1.2rem;
+  padding:0.6rem 1rem;
+}
+
+form input, form button{
+  flex:1;
+  height: 2rem;
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 0.3rem;
+  padding:0 0.3rem;
+}
+
+form button{
+  background-color: rgb(42, 204, 9);
+  border:none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover{
+  scale:1.01;
+}
+
+form button:active{
+  scale: 0.98;
+}
+
+
+.note-container{
+  display: flex;
+  gap:2rem;
+}
+
+.note{
+  text-align: center;
+  border:1px solid white;
+  width: 12rem;
+  height: 10rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  gap:0.4rem
+}
+
+
+.note h1, .note p{
+  text-transform: capitalize;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.note button.delete-btn{
+  color:white;
+  background-color: red;
+  border:none;
+  cursor: pointer;
+  padding:0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  transition: all 0.4s ease;
+  width: 5rem;
+}
+
+.note button.delete-btn:active{
+  scale:0.97;
+}
+
+.note button.update-btn{
+   color:white;
+  background-color: rgb(0, 153, 255);
+  border:none;
+  cursor: pointer;
+  padding:0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  width: 5rem;
+
+  transition: all 0.4s ease;
+}
+
